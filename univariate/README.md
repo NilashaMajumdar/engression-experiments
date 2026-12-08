@@ -8,8 +8,12 @@ The data are from [Epicasting](https://github.com/mad-stat/Epicasting) and are a
 
 ## Contents
 
-- `tuning/`: Optuna tuning notebooks (one per model × horizon)
-- `studies/`: finished Optuna studies (`.db`)
+- `tuning/`: Optuna tuning notebooks, one per model × horizon (`dengue/`, `malaria/`)
+  - The chapter uses two horizons: short (H = 4) and long (H = 13). The four `*-tune-medium`
+    notebooks in `dengue/` (EnBlockRNN, EnTCN, EnTransformer, EnTSMixer) come from an
+    earlier three-horizon setup and are not used in the results.
+  - Some file names differ slightly but refer to the same model: `entransformers` =
+    `entransformer` and `en-tcn` = `entcn`.- `studies/`: finished Optuna studies (`.db`)
 - `results/engressionts-results.ipynb`: final training and evaluation of all models
 - `results/`: config, metrics, tables (CSV + LaTeX), figures and forecasts
 
