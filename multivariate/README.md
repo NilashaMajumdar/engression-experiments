@@ -63,7 +63,7 @@ multivariate/
 │   ├── config/   best hyperparameters (one JSON per horizon)
 │   └── studies/  Optuna studies (.db)
 └── results/
-    ├── final-testing.ipynb   final training and evaluation of all 8 models
+    ├── final-result.ipynb   final training and evaluation of all 8 models
     ├── config/      run_info.json (settings, tuned values, package versions), splits.csv, best_params.json
     ├── metrics/     test metrics per seed, mean, sd; validation vs test CRPS; STEN lag importance
     ├── tables/      S1 training times, S2 seed sd, S3 hyperparameters, S4 all metrics (CSV + LaTeX)
@@ -85,7 +85,7 @@ repositories itself.
 
 1. (Optional) Rerun the tuning notebooks in `mven/`, `gcen/tuning/` and `sten/`. The
    finished studies and best hyperparameters are already included.
-2. Run `results/final-testing.ipynb` with the data files and the three `config/` folders
+2. Run `results/final-result.ipynb` with the data files and the three `config/` folders
    attached. The notebook:
    - checks each tuning file against the data fingerprint (MD5);
    - uses GCEN method A (`GCEN_METHOD = "A"`);
