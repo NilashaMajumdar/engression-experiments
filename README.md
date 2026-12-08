@@ -4,7 +4,7 @@ Code, tuning studies, forecasts and results for the empirical evaluation of
 engression-based forecasting models. The evaluation uses two weekly epidemic series and
 one daily spatiotemporal air-quality dataset. Every model is tuned with Optuna on
 validation CRPS. Final models are trained over 5 seeds and evaluated with point metrics
-(MAE, RMSE, MASE, …) and probabilistic metrics (CRPS, 95% coverage and width, Winkler,
+(MAE, RMSE, MASE) and probabilistic metrics (CRPS, 95% coverage and width, Winkler,
 pinball).
 
 ## Experiments
