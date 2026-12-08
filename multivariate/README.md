@@ -56,7 +56,7 @@ multivariate/
 │   └── studies/  Optuna studies (.db)
 ├── gcen/
 │   ├── tuning/   gcen-tune-short-1.ipynb, gcen-tune-long-1.ipynb
-│   ├── config/   best_params_{short,long}_{1,2}.json
+│   ├── config/   best_params_{short,long}_1.json
 │   └── studies/  Optuna studies (.db)
 ├── sten/
 │   ├── sten-h30-h90.ipynb   tuning notebook (both horizons)
@@ -71,10 +71,8 @@ multivariate/
     └── forecasts/   <model>/{short,long}/H<h>_seed<s>.npy, plus forecast_quantiles.csv
 ```
 
-The GCEN files ending in `_1` are the configuration used in the chapter: method A, a
-complete graph. The `_2` files come from a 10-km-scaled graph (method B), which was
-compared but not used. Each `forecasts/*.npy` array has shape `(100, H, 17)`
-(samples × days × stations).
+The GCEN files ending in `_1` are the configuration used in the chapter: method A, a complete graph. The _2 files come from a 10-km-scaled graph (method B), which was compared but not used. They are kept in archive/GCEN/. 
+Each `forecasts/*.npy` array has shape `(100, H, 17)` (samples × days × stations).
 
 ## Reproducing
 
