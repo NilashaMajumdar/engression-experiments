@@ -35,6 +35,6 @@ Source: [GraphSVR](https://github.com/ctanujit/GraphSVR/tree/main/Data).
 - The PM10 file has no date column. Its rows are the days 2021-01-01 to 2024-12-31, and its
   columns match the rows of the station file **by order**.
 - Some missing days in the published data were filled by linear interpolation. These
-  values are kept as published. `multivariate/results/final-testing.ipynb` flags them so
+  values are kept as published. `multivariate/results/final-result.ipynb` flags them so
   the forecast figure shows stations with real measurements in the test period.
 - Station distances are computed from the coordinates with the Haversine formula.
