@@ -56,14 +56,14 @@ multivariate/
 │   └── studies/  Optuna studies (.db)
 ├── gcen/
 │   ├── tuning/   gcen-tune-short-1.ipynb, gcen-tune-long-1.ipynb
-│   ├── config/   best_params_{short,long}_{1,2}.json
+│   ├── config/   best_params_{short,long}_1.json
 │   └── studies/  Optuna studies (.db)
 ├── sten/
 │   ├── sten-h30-h90.ipynb   tuning notebook (both horizons)
 │   ├── config/   best hyperparameters (one JSON per horizon)
 │   └── studies/  Optuna studies (.db)
 └── results/
-    ├── final-testing.ipynb   final training and evaluation of all 8 models
+    ├── final-result.ipynb   final training and evaluation of all 8 models
     ├── config/      run_info.json (settings, tuned values, package versions), splits.csv, best_params.json
     ├── metrics/     test metrics per seed, mean, sd; validation vs test CRPS; STEN lag importance
     ├── tables/      S1 training times, S2 seed sd, S3 hyperparameters, S4 all metrics (CSV + LaTeX)
@@ -71,10 +71,8 @@ multivariate/
     └── forecasts/   <model>/{short,long}/H<h>_seed<s>.npy, plus forecast_quantiles.csv
 ```
 
-The GCEN files ending in `_1` are the configuration used in the chapter: method A, a
-complete graph. The `_2` files come from a 10-km-scaled graph (method B), which was
-compared but not used. Each `forecasts/*.npy` array has shape `(100, H, 17)`
-(samples × days × stations).
+The GCEN files ending in `_1` are the configuration used in the chapter: method A, a complete graph. The _2 files come from a 10-km-scaled graph (method B), which was compared but not used. They are kept in archive/GCEN/. 
+Each `forecasts/*.npy` array has shape `(100, H, 17)` (samples × days × stations).
 
 ## Reproducing
 
@@ -85,7 +83,7 @@ repositories itself.
 
 1. (Optional) Rerun the tuning notebooks in `mven/`, `gcen/tuning/` and `sten/`. The
    finished studies and best hyperparameters are already included.
-2. Run `results/final-testing.ipynb` with the data files and the three `config/` folders
+2. Run `results/final-result.ipynb` with the data files and the three `config/` folders
    attached. The notebook:
    - checks each tuning file against the data fingerprint (MD5);
    - uses GCEN method A (`GCEN_METHOD = "A"`);

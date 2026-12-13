@@ -4,7 +4,7 @@ Code, tuning studies, forecasts and results for the empirical evaluation of
 engression-based forecasting models. The evaluation uses two weekly epidemic series and
 one daily spatiotemporal air-quality dataset. Every model is tuned with Optuna on
 validation CRPS. Final models are trained over 5 seeds and evaluated with point metrics
-(MAE, RMSE, MASE, …) and probabilistic metrics (CRPS, 95% coverage and width, Winkler,
+(MAE, RMSE, MASE) and probabilistic metrics (CRPS, 95% coverage and width, Winkler,
 pinball).
 
 ## Experiments
@@ -15,9 +15,14 @@ pinball).
 | Horizons | 4 and 13 weeks | 30 and 90 days |
 | Engression models | EnBlockRNN, EnTCN, EnTransformer, EnTSMixer, EnBEATS, EnHiTS, EnTiDE ([`engressionts`](https://pypi.org/project/engressionts/) 0.1.1) | MVEN, GCEN, STEN ([`stengression`](https://pypi.org/project/stengression/) 0.0.3) |
 | Benchmarks | The matching Darts architecture trained with Gaussian likelihood, using the engression model's tuned hyperparameters | DeepAR, Prob-iTransformer, GpGp, DiffSTG, STESN (default or published settings) |
-| Main notebook | [`univariate/results/engressionts-results.ipynb`](univariate/results/engressionts-results.ipynb) | [`multivariate/results/final-testing.ipynb`](multivariate/results/final-testing.ipynb) |
+| Main notebook | [`univariate/results/engressionts-results.ipynb`](univariate/results/engressionts-results.ipynb) |[`multivariate/results/final-result.ipynb`](multivariate/results/final-result.ipynb)|
 
 Each folder has its own README with the setup, folder layout and steps to reproduce.
+
+## Follow-up work
+
+Calibration of the spatiotemporal models and comparison with simple baselines:
+[engression-calibration-baselines](https://github.com/NilashaMajumdar/engression-calibration-baselines).
 
 ## Repository layout
 
