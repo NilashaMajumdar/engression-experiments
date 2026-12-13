@@ -19,6 +19,11 @@ pinball).
 
 Each folder has its own README with the setup, folder layout and steps to reproduce.
 
+## Follow-up work
+
+Calibration of the spatiotemporal models and comparison with simple baselines:
+[engression-calibration-baselines](https://github.com/NilashaMajumdar/engression-calibration-baselines).
+
 ## Repository layout
 
 ```
